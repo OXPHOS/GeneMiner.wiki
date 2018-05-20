@@ -34,7 +34,7 @@ sudo touch /etc/nginx/sites-available/application
 sudo ln -s /etc/nginx/sites-available/application /etc/nginx/sites-enabled/application
 sudo nano /etc/nginx/sites-enabled/application
 ```
-And paste:
+And paste (exactly):
 ```
 server {
     location / {
