@@ -46,10 +46,16 @@ server {
 ```
 
 Finally, run 
+`gunicorn foldername:appvariablename` outside the folder. (Appvariablename: `Flask(__name__)`)
+
+In this case:
 `GeneMiner/flask-dash-app $ gunicorn app:app`
 
 To run in the background:
 `GeneMiner/flask-dash-app $ gunicorn app:app -D`
+
+Kill the process:
+`pkill gunicorn`
 
 
 
