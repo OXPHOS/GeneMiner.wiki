@@ -23,6 +23,4 @@ Transfer manifest and JSON files to control machine
 
 #### 3. Dataset download
 
-On control machine:
-
 `path/to/gdc-client download -m path/to/manifest/files .`
